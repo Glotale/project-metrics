@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T22:59:27.722Z",
+  "lastUpdated": "2026-12-09T09:18:10.405Z",
   "summary": {
     "total": 75,
     "done": 11,
@@ -9,7 +9,7 @@
     "unset": 40,
     "completionRate": 15,
     "avgCycleDays": 25,
-    "avgAgeDays": 257,
+    "avgAgeDays": 258,
     "unassignedCount": 55
   },
   "byStatus": {
@@ -325,8 +325,8 @@
         "milestone": "Q1 2026",
         "assignees": [],
         "currentStatus": "To Do",
-        "currentStatusDays": 279,
-        "daysInFlight": 279
+        "currentStatusDays": 280,
+        "daysInFlight": 280
       },
       {
         "number": 25,
@@ -376,8 +376,8 @@
         "milestone": null,
         "assignees": [],
         "currentStatus": "To Do",
-        "currentStatusDays": 251,
-        "daysInFlight": 251
+        "currentStatusDays": 252,
+        "daysInFlight": 252
       },
       {
         "number": 79,
@@ -389,8 +389,8 @@
         "milestone": null,
         "assignees": [],
         "currentStatus": "To Do",
-        "currentStatusDays": 251,
-        "daysInFlight": 251
+        "currentStatusDays": 252,
+        "daysInFlight": 252
       },
       {
         "number": 77,
@@ -400,8 +400,8 @@
         "milestone": null,
         "assignees": [],
         "currentStatus": "To Do",
-        "currentStatusDays": 251,
-        "daysInFlight": 251
+        "currentStatusDays": 252,
+        "daysInFlight": 252
       },
       {
         "number": 80,
@@ -411,8 +411,8 @@
         "milestone": null,
         "assignees": [],
         "currentStatus": "To Do",
-        "currentStatusDays": 251,
-        "daysInFlight": 251
+        "currentStatusDays": 252,
+        "daysInFlight": 252
       },
       {
         "number": 78,
@@ -424,8 +424,8 @@
         "milestone": null,
         "assignees": [],
         "currentStatus": "To Do",
-        "currentStatusDays": 251,
-        "daysInFlight": 251
+        "currentStatusDays": 252,
+        "daysInFlight": 252
       },
       {
         "number": 94,
@@ -439,8 +439,8 @@
           "Iyanumi"
         ],
         "currentStatus": "To Do",
-        "currentStatusDays": 217,
-        "daysInFlight": 217
+        "currentStatusDays": 218,
+        "daysInFlight": 218
       },
       {
         "number": 103,
@@ -450,8 +450,8 @@
         "milestone": null,
         "assignees": [],
         "currentStatus": "To Do",
-        "currentStatusDays": 215,
-        "daysInFlight": 215
+        "currentStatusDays": 216,
+        "daysInFlight": 216
       },
       {
         "number": 48,
@@ -492,7 +492,7 @@
         "milestone": "Q1 2026",
         "assignees": [],
         "currentStatus": "In review",
-        "currentStatusDays": 254,
+        "currentStatusDays": 255,
         "daysInFlight": null
       },
       {
@@ -507,7 +507,7 @@
         "milestone": "Q1 2026",
         "assignees": [],
         "currentStatus": "In progress",
-        "currentStatusDays": 254,
+        "currentStatusDays": 255,
         "daysInFlight": null
       },
       {
@@ -520,7 +520,7 @@
         "milestone": "Q1 2026",
         "assignees": [],
         "currentStatus": "In progress",
-        "currentStatusDays": 254,
+        "currentStatusDays": 255,
         "daysInFlight": null
       },
       {
@@ -535,7 +535,7 @@
           "Iyanumi"
         ],
         "currentStatus": "In progress",
-        "currentStatusDays": 254,
+        "currentStatusDays": 255,
         "daysInFlight": null
       },
       {
@@ -682,7 +682,7 @@
       "milestone": null,
       "createdAt": "2026-04-07T23:47:40Z",
       "closedAt": "2026-05-14T08:08:05Z",
-      "ageDays": 244
+      "ageDays": 245
     },
     {
       "number": 7,
@@ -1759,7 +1759,7 @@
       "milestone": null,
       "createdAt": "2026-04-07T07:44:24Z",
       "closedAt": "2026-04-28T07:58:12Z",
-      "ageDays": 245
+      "ageDays": 246
     },
     {
       "number": 31,
@@ -1793,7 +1793,7 @@
       "milestone": null,
       "createdAt": "2026-04-07T23:51:07Z",
       "closedAt": "2026-05-14T08:09:34Z",
-      "ageDays": 244
+      "ageDays": 245
     },
     {
       "number": 90,
@@ -1864,7 +1864,7 @@
       "milestone": null,
       "createdAt": "2026-05-06T09:07:03Z",
       "closedAt": "2026-05-14T08:12:24Z",
-      "ageDays": 216
+      "ageDays": 217
     },
     {
       "number": 99,
