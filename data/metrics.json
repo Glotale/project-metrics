@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T23:05:13.737Z",
+  "lastUpdated": "2027-01-01T05:08:05.146Z",
   "summary": {
     "total": 75,
     "done": 11,
@@ -9,7 +9,7 @@
     "unset": 40,
     "completionRate": 15,
     "avgCycleDays": 25,
-    "avgAgeDays": 280,
+    "avgAgeDays": 281,
     "unassignedCount": 55
   },
   "byStatus": {
@@ -325,8 +325,8 @@
         "milestone": "Q1 2026",
         "assignees": [],
         "currentStatus": "To Do",
-        "currentStatusDays": 302,
-        "daysInFlight": 302
+        "currentStatusDays": 303,
+        "daysInFlight": 303
       },
       {
         "number": 25,
@@ -376,8 +376,8 @@
         "milestone": null,
         "assignees": [],
         "currentStatus": "To Do",
-        "currentStatusDays": 274,
-        "daysInFlight": 274
+        "currentStatusDays": 275,
+        "daysInFlight": 275
       },
       {
         "number": 79,
@@ -389,8 +389,8 @@
         "milestone": null,
         "assignees": [],
         "currentStatus": "To Do",
-        "currentStatusDays": 274,
-        "daysInFlight": 274
+        "currentStatusDays": 275,
+        "daysInFlight": 275
       },
       {
         "number": 77,
@@ -400,8 +400,8 @@
         "milestone": null,
         "assignees": [],
         "currentStatus": "To Do",
-        "currentStatusDays": 274,
-        "daysInFlight": 274
+        "currentStatusDays": 275,
+        "daysInFlight": 275
       },
       {
         "number": 80,
@@ -411,8 +411,8 @@
         "milestone": null,
         "assignees": [],
         "currentStatus": "To Do",
-        "currentStatusDays": 274,
-        "daysInFlight": 274
+        "currentStatusDays": 275,
+        "daysInFlight": 275
       },
       {
         "number": 78,
@@ -424,8 +424,8 @@
         "milestone": null,
         "assignees": [],
         "currentStatus": "To Do",
-        "currentStatusDays": 274,
-        "daysInFlight": 274
+        "currentStatusDays": 275,
+        "daysInFlight": 275
       },
       {
         "number": 94,
@@ -439,8 +439,8 @@
           "Iyanumi"
         ],
         "currentStatus": "To Do",
-        "currentStatusDays": 240,
-        "daysInFlight": 240
+        "currentStatusDays": 241,
+        "daysInFlight": 241
       },
       {
         "number": 103,
@@ -450,8 +450,8 @@
         "milestone": null,
         "assignees": [],
         "currentStatus": "To Do",
-        "currentStatusDays": 238,
-        "daysInFlight": 238
+        "currentStatusDays": 239,
+        "daysInFlight": 239
       },
       {
         "number": 48,
@@ -682,7 +682,7 @@
       "milestone": null,
       "createdAt": "2026-04-07T23:47:40Z",
       "closedAt": "2026-05-14T08:08:05Z",
-      "ageDays": 267
+      "ageDays": 268
     },
     {
       "number": 7,
@@ -1793,7 +1793,7 @@
       "milestone": null,
       "createdAt": "2026-04-07T23:51:07Z",
       "closedAt": "2026-05-14T08:09:34Z",
-      "ageDays": 267
+      "ageDays": 268
     },
     {
       "number": 90,
